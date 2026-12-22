@@ -2,7 +2,7 @@
 // them as received, so these are fixtures, not the registry: the registry is the API's.
 import type { SdkError } from '@ledger/sdk';
 
-const RUNBOOK = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const RUNBOOK = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 const fixture = (code: string, message: string, hint: string): SdkError => ({
   code,

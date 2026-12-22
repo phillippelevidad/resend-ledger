@@ -196,14 +196,14 @@ echo "$AWS_REGION"
    Expect: first exactly
 
    ```text
-   {"error":{"code":"forbidden","message":"The token is valid but lacks the scope this operation needs.","hint":"Use an `operate` token, or ask its owner for one.","docs":"https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#forbidden"}}
+   {"error":{"code":"forbidden","message":"The token is valid but lacks the scope this operation needs.","hint":"Use an `operate` token, or ask its owner for one.","docs":"https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#forbidden"}}
    403
    ```
 
    then exactly
 
    ```text
-   {"error":{"code":"unauthorized","message":"Bearer token missing, malformed, bad-tag, unknown or revoked.","hint":"Set `LEDGER_TOKEN` to an active token.","docs":"https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#unauthorized"}}
+   {"error":{"code":"unauthorized","message":"Bearer token missing, malformed, bad-tag, unknown or revoked.","hint":"Set `LEDGER_TOKEN` to an active token.","docs":"https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#unauthorized"}}
    401
    ```
 
@@ -242,7 +242,7 @@ echo "$AWS_REGION"
        "code": "last_operate_token",
        "message": "Revoking this token would leave no active `operate` token.",
        "hint": "Create another `operate` token first.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#last_operate_token"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#last_operate_token"
      }
    }
    ```
@@ -403,7 +403,7 @@ echo "$AWS_REGION"
        "code": "api_unavailable",
        "message": "The Ledger API did not answer with a Ledger response.",
        "hint": "Check `LEDGER_URL`. The kill switch may be tripped: check the budget alerts, then run the re-arm script.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#api_unavailable"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#api_unavailable"
      }
    }
    ```
@@ -713,7 +713,7 @@ echo "$AWS_REGION"
    Expect: exactly
 
    ```text
-   {"error":{"code":"unauthorized","message":"Bearer token missing, malformed, bad-tag, unknown or revoked.","hint":"Set `LEDGER_TOKEN` to an active token.","docs":"https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#unauthorized"}}
+   {"error":{"code":"unauthorized","message":"Bearer token missing, malformed, bad-tag, unknown or revoked.","hint":"Set `LEDGER_TOKEN` to an active token.","docs":"https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#unauthorized"}}
    401
    ```
 
@@ -828,7 +828,7 @@ echo "$AWS_REGION"
        "code": "forbidden",
        "message": "The token is valid but lacks the scope this operation needs.",
        "hint": "Use an `operate` token, or ask its owner for one.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#forbidden"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#forbidden"
      }
    }
    ```
@@ -859,7 +859,7 @@ echo "$AWS_REGION"
        "code": "unauthorized",
        "message": "Bearer token missing, malformed, bad-tag, unknown or revoked.",
        "hint": "Set `LEDGER_TOKEN` to an active token.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#unauthorized"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#unauthorized"
      }
    }
    ```

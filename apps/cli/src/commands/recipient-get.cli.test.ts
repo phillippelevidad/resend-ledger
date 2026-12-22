@@ -20,7 +20,7 @@ const recipientNotFound: SdkError = {
   code: 'recipient_not_found',
   message: 'No event has ever named this address.',
   hint: 'Check the address. If it was emailed recently, run `ledger gaps`.',
-  docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#recipient_not_found',
+  docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#recipient_not_found',
 };
 
 const found = () => new FakeLedgerClient({ recipientsGet: { data: hardBounced, error: null } });

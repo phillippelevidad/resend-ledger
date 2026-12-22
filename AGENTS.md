@@ -6,8 +6,8 @@ alwaysApply: true
 # Ledger
 
 A reliable email-event ledger for Resend webhooks: durable ingest, order-independent state,
-idempotent reactions, recovery of missed events, and CLI / SDK / MCP interfaces. A public
-portfolio project, built as part of an application to Resend. Not affiliated with Resend.
+idempotent reactions, recovery of missed events, and CLI / SDK / MCP interfaces. An independent
+open-source project, built in public. Not affiliated with Resend.
 
 <critical>
 

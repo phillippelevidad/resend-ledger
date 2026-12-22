@@ -70,7 +70,7 @@ const emailNotFound = {
   code: 'email_not_found',
   message: 'No event has been recorded for this email id.',
   hint: 'Events may still be queued, or missed: run `ledger gaps`.',
-  docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#email_not_found',
+  docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#email_not_found',
 };
 
 describe('createLedgerClient', () => {
@@ -166,7 +166,7 @@ describe('createLedgerClient', () => {
       code: 'forbidden',
       message: 'The token is valid but lacks the scope this operation needs.',
       hint: 'Use an `operate` token, or ask its owner for one.',
-      docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#forbidden',
+      docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#forbidden',
     };
 
     type Case = [string, (ledger: LedgerClient) => Promise<unknown>, string, string, unknown];
@@ -392,7 +392,7 @@ describe('createLedgerClient', () => {
       message:
         'Another reconcile run is unfinished and still inside its time budget; runs never overlap.',
       hint: 'Wait for it: `ledger gaps`.',
-      docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#reconcile_in_progress',
+      docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#reconcile_in_progress',
     };
 
     type Case = [string, (ledger: LedgerClient) => Promise<unknown>, string, string, string];
@@ -479,7 +479,7 @@ describe('createLedgerClient', () => {
       code: 'api_unavailable',
       message: 'The Ledger API did not answer with a Ledger response.',
       hint: 'Check `LEDGER_URL`. The kill switch may be tripped: check the budget alerts, then run the re-arm script.',
-      docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#api_unavailable',
+      docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#api_unavailable',
     });
   });
 });

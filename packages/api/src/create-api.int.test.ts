@@ -6,7 +6,7 @@ import { bearer, issueTestToken, testApiDeps } from './testing.ts';
 // D23 with the auth middleware in front (D18): an unmatched method or path answers
 // `route_not_found` once the token passes its lookup, which needs the database.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let t: TestDatabase;
 let api: ReturnType<typeof createApi>;

@@ -10,7 +10,7 @@ import type { CreatedTokenResponse } from './token-response.schema.ts';
 // Ships 5, R11 (D3, D21), as the runtime role: `token.create` mints under the installation's tag
 // key, stores the hash only, and answers the plaintext this once.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let t: TestDatabase;
 let api: ReturnType<typeof createApi>;

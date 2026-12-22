@@ -9,7 +9,7 @@ import { bearer, issueTestToken, testApiDeps } from './testing.ts';
 // D20, through the real middleware: `worker.resumeEventSource` needs `operate`, sends the worker
 // the resume event, and parses its answer before trusting it.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let t: TestDatabase;
 let operate: string;
