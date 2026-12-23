@@ -335,7 +335,7 @@ describe('email.get', () => {
         code: 'email_not_found',
         message: 'No event has been recorded for this email id.',
         hint: 'Events may still be queued, or missed: run `ledger gaps`.',
-        docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#email_not_found',
+        docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#email_not_found',
       },
     });
   });
@@ -350,7 +350,7 @@ describe('email.get', () => {
         code: 'validation_failed',
         message: "email_id must be 1 to 128 characters from A-Z, a-z, 0-9, '.', '_' and '-'.",
         hint: 'Fix the field the message names, then retry.',
-        docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#validation_failed',
+        docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#validation_failed',
       });
     },
   );

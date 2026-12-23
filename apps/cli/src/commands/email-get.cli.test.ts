@@ -70,7 +70,7 @@ const emailNotFound: SdkError = {
   code: 'email_not_found',
   message: 'No event has been recorded for this email id.',
   hint: 'Events may still be queued, or missed: run `ledger gaps`.',
-  docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#email_not_found',
+  docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#email_not_found',
 };
 
 const found = () => new FakeLedgerClient({ emailsGet: { data: bouncedEmail, error: null } });

@@ -53,7 +53,7 @@ describe('errorRegistry', () => {
   it('links each runbook entry by its code under the one base URL', () => {
     expect(errorRegistry.route_not_found.docs).toBe(`${RUNBOOK_BASE_URL}#route_not_found`);
     expect(RUNBOOK_BASE_URL).toBe(
-      'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md',
+      'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md',
     );
   });
 

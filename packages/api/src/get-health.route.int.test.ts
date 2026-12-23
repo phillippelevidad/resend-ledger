@@ -18,7 +18,7 @@ import { bearer, issueTestToken, testApiDeps } from './testing.ts';
 // file runs its own container (pp-testing → Outage tests). Slice 4 D27: `last_reconcile_run` is read
 // in the same database attempt, and the three reconcile routes answer `503` during the outage.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let outage: OutageDatabase;
 let database: Database;

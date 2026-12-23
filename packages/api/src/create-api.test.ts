@@ -7,7 +7,7 @@ import { bearer, TEST_TOKEN_TAG_KEY, testApiDeps } from './testing/api-test-deps
 // D22 and D23: the read API's one error mapping, with no database behind it. Ships 8. A case that
 // needs a token to pass the lookup is in `create-api.int.test.ts`: the lookup needs the database.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 // Tag-valid, so the middleware goes on to its lookup, which these tests make fail.
 const token = mintApiToken(TEST_TOKEN_TAG_KEY).token;

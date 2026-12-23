@@ -254,7 +254,7 @@ pnpm dev:full
        "code": "email_not_found",
        "message": "No event has been recorded for this email id.",
        "hint": "Events may still be queued, or missed: run `ledger gaps`.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#email_not_found"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#email_not_found"
      }
    }
    ```
@@ -291,7 +291,7 @@ pnpm dev:full
        "code": "validation_failed",
        "message": "email_id must be 1 to 128 characters from A-Z, a-z, 0-9, '.', '_' and '-'.",
        "hint": "Fix the field the message names, then retry.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#validation_failed"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#validation_failed"
      }
    }
    ```
@@ -317,7 +317,7 @@ pnpm dev:full
        "code": "database_unavailable",
        "message": "The database is unreachable.",
        "hint": "The queue holds events meanwhile (ADR-015); retry, then `ledger worker resume`. `ledger health` shows storage used.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#database_unavailable"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#database_unavailable"
      }
    }
    ```
@@ -388,7 +388,7 @@ pnpm dev:full
    Expect: exactly
 
    ```text
-   {"error":{"code":"route_not_found","message":"No operation at this method and path.","hint":"Check `LEDGER_URL`, and that the CLI or SDK version matches the API's.","docs":"https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#route_not_found"}}
+   {"error":{"code":"route_not_found","message":"No operation at this method and path.","hint":"Check `LEDGER_URL`, and that the CLI or SDK version matches the API's.","docs":"https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#route_not_found"}}
    404
    ```
 

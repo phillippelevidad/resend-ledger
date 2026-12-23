@@ -159,7 +159,7 @@ export AWS_PROFILE=ledger AWS_REGION=us-east-2
    ```
 
    Expect: exactly
-   `The dead-letter queue holds at least one message. Runbook: https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#ledgerapp-dlq-depth`.
+   `The dead-letter queue holds at least one message. Runbook: https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#ledgerapp-dlq-depth`.
    This text is the body line of the alarm email (D18).
    **Ask-first:** an AWS read.
 
@@ -170,7 +170,7 @@ export AWS_PROFILE=ledger AWS_REGION=us-east-2
    ```
 
    Expect: five lines, each the alarm name, a tab, then its description ending
-   `. Runbook: https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#<the name in lowercase>`:
+   `. Runbook: https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#<the name in lowercase>`:
    `LedgerApp-api-5xx` → `The HTTP API answered at least one 5xx`; `LedgerApp-dlq-depth` → B1's;
    `LedgerApp-queue-age` → `The oldest message on the source queue is older than 15 minutes`;
    `LedgerApp-usage-trip` → `The HTTP API passed its 15-minute request ceiling and published to the trip topic`;
@@ -486,7 +486,7 @@ export AWS_PROFILE=ledger AWS_REGION=us-east-2
        "code": "validation_failed",
        "message": "limit must be an integer from 1 to 10.",
        "hint": "Fix the field the message names, then retry.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#validation_failed"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#validation_failed"
      }
    }
    ```
@@ -752,7 +752,7 @@ run restored what it changed in its own `finally`.
        "code": "unauthorized",
        "message": "Bearer token missing, malformed, bad-tag, unknown or revoked.",
        "hint": "Set `LEDGER_TOKEN` to an active token.",
-       "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#unauthorized"
+       "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#unauthorized"
      }
    }
    ```

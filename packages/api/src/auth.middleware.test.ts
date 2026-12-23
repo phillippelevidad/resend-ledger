@@ -9,7 +9,7 @@ import { bearer, TEST_TOKEN_TAG_KEY, testApiDeps } from './testing/api-test-deps
 // `503`. So a `401` here is itself the evidence that no connection was attempted, and the
 // tag-valid contrast case shows the same app does attempt one once the tag verifies.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 const unauthorized = {
   error: {

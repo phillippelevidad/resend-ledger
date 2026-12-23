@@ -118,7 +118,7 @@ $ ledger email does-not-exist --json
     "code": "email_not_found",
     "message": "No event has been recorded for this email id.",
     "hint": "Events may still be queued, or missed: run `ledger gaps`.",
-    "docs": "https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#email_not_found"
+    "docs": "https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#email_not_found"
   }
 }
 ```
@@ -220,8 +220,8 @@ No AWS account needed for this one. You need Node.js 24, pnpm 10 (`corepack enab
 version from `package.json`) and Docker.
 
 ```bash
-git clone https://github.com/phillippelevidad/resend-application.git
-cd resend-application
+git clone https://github.com/phillippelevidad/resend-ledger.git
+cd resend-ledger
 pnpm install
 pnpm dev:full      # starts Postgres in Docker and the local server; prints LEDGER READY
 ```

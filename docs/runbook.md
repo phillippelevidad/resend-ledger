@@ -1,6 +1,6 @@
 # Ledger runbook
 
-Ledger is an independent portfolio project. Not affiliated with Resend.
+Ledger is an independent open-source project. Not affiliated with Resend.
 
 One entry per CloudWatch alarm the stacks deploy, and one per error code whose `docs` link points
 here ([error codes](../.ai/api-contract.md#error-codes)). Each entry gives what it **Means**, the

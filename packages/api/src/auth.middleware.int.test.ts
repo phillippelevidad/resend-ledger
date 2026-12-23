@@ -10,7 +10,7 @@ import { bearer, issueTestToken, TEST_TOKEN_TAG_KEY, testApiDeps } from './testi
 // Ships 5, R9 (D18), as the runtime role: the lookup after the tag check, and each route's scope.
 // The `401` paths that never reach the database are `auth.middleware.test.ts`.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 const unauthorized = {
   code: 'unauthorized',

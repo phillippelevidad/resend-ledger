@@ -10,7 +10,7 @@ import type { TokenResponse } from './token-response.schema.ts';
 // revoked token's next request, and never revokes the last active `operate` token. The concurrent
 // form of that guard, through the same command, is `revoke-token.command.int.test.ts`.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let t: TestDatabase;
 let api: ReturnType<typeof createApi>;

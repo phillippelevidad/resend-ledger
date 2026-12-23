@@ -23,7 +23,7 @@ import { bearer, issueTestToken, testApiDeps } from './testing.ts';
 // failing, and validates `limit` with its own range. One case stops the server, so this file runs
 // its own container for every case (pp-testing → Outage tests).
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let outage: OutageDatabase;
 let database: Database;

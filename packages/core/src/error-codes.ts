@@ -45,7 +45,7 @@ export type ReconcileRunErrorCode = (typeof reconcileRunErrorCodes)[number];
 // D4: the runbook in this repo's public GitHub tree (`docs/runbook.md`, slice 3); every runbook link
 // resolves to a heading there (`infra/src/runbook-links.test.ts`).
 export const RUNBOOK_BASE_URL =
-  'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+  'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 // `status` is null for a run-outcome code (stored on the run, never an HTTP status of its own) and
 // for a client-side code (raised by the SDK, never by the API).

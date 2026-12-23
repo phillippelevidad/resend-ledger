@@ -11,7 +11,7 @@ import type { TokenListResponse } from './token-response.schema.ts';
 // `after`, and never answers a hash or a plaintext token. This file's clone holds exactly the three
 // tokens `beforeAll` issues, so the pages are known.
 
-const runbook = 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md';
+const runbook = 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md';
 
 let t: TestDatabase;
 let api: ReturnType<typeof createApi>;

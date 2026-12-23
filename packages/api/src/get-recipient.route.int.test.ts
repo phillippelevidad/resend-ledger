@@ -62,7 +62,7 @@ const bodyFailure = {
   code: 'validation_failed',
   message: 'The request body must be a JSON object with an address field.',
   hint: 'Send Content-Type: application/json with a JSON body.',
-  docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#validation_failed',
+  docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#validation_failed',
 };
 
 describe('recipient.get', () => {
@@ -104,7 +104,7 @@ describe('recipient.get', () => {
       code: 'recipient_not_found',
       message: 'No event has ever named this address.',
       hint: 'Check the address. If it was emailed recently, run `ledger gaps`.',
-      docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#recipient_not_found',
+      docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#recipient_not_found',
     });
     expect(text).not.toContain('bounced+never');
   });
@@ -126,7 +126,7 @@ describe('recipient.get', () => {
         code: 'validation_failed',
         message: 'address must be an email address of at most 320 characters.',
         hint: 'Fix the field the message names, then retry.',
-        docs: 'https://github.com/phillippelevidad/resend-application/blob/main/docs/runbook.md#validation_failed',
+        docs: 'https://github.com/phillippelevidad/resend-ledger/blob/main/docs/runbook.md#validation_failed',
       });
       if (address.trim() !== '') {
         expect(text).not.toContain(address);
